@@ -2,6 +2,10 @@
 
 A small 2D boss fight made in Unity. You face a hooded boss with sword attacks, a lunge, fireball volleys and a floor-shaking Sword Slam. A well-timed parry is your main defence, and shadow-dashing behind the boss opens its back to your sword.
 
+**Play in your browser:** https://rohansamanta666.github.io/Parry_Master_Game/
+
+The first visit downloads about 44 MB. Click the game once so it receives the keyboard.
+
 ![Gameplay](Docs/Part14-Gameplay.png)
 
 ## Unity version
