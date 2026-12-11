@@ -6,7 +6,7 @@ A small 2D boss fight made in Unity. You face a hooded boss with sword attacks, 
 
 The first visit downloads about 44 MB. Select **Play Fullscreen** to load the game. After exiting fullscreen, press **F** or click the fullscreen button in the top-right corner to return.
 
-![Gameplay](Docs/Part14-Gameplay.png)
+![Gameplay: the hero faces the Ashen Warden as it casts a fireball](Docs/Gameplay-Web.png)
 
 ## Unity version
 
