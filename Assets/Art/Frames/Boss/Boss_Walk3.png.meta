@@ -1,0 +1,731 @@
+fileFormatVersion: 2
+guid: f17aaa79965537a42a97f61e09bdd9c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3713708013768367164
+    second: Boss_Walk3_0
+  - first:
+      213: -1584124192515200238
+    second: Boss_Walk3_1
+  - first:
+      213: -1055357771473704348
+    second: Boss_Walk3_2
+  - first:
+      213: 2025321021131374990
+    second: Boss_Walk3_3
+  - first:
+      213: 3942695422410501480
+    second: Boss_Walk3_4
+  - first:
+      213: -6157025128413300888
+    second: Boss_Walk3_5
+  - first:
+      213: 1440598253026160543
+    second: Boss_Walk3_6
+  - first:
+      213: -5999458603329767272
+    second: Boss_Walk3_7
+  - first:
+      213: 503935812095915563
+    second: Boss_Walk3_8
+  - first:
+      213: 6983108563225987663
+    second: Boss_Walk3_9
+  - first:
+      213: 1453281001509545976
+    second: Boss_Walk3_10
+  - first:
+      213: -4594917863318172345
+    second: Boss_Walk3_11
+  - first:
+      213: 8410982905032961673
+    second: Boss_Walk3_12
+  - first:
+      213: 7432707709137415668
+    second: Boss_Walk3_13
+  - first:
+      213: 5998473564659020008
+    second: Boss_Walk3_14
+  - first:
+      213: -6126888466974412884
+    second: Boss_Walk3_15
+  - first:
+      213: 5929113156149114181
+    second: Boss_Walk3_16
+  - first:
+      213: -7254563649739294825
+    second: Boss_Walk3_17
+  - first:
+      213: -3115177599991596535
+    second: Boss_Walk3_18
+  - first:
+      213: 2990664010103182946
+    second: Boss_Walk3_19
+  - first:
+      213: -4465876738785742219
+    second: Boss_Walk3_20
+  - first:
+      213: -5638987358970993896
+    second: Boss_Walk3_21
+  - first:
+      213: 924253000635637679
+    second: Boss_Walk3_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Walk3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1242
+        height: 1189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3a0dfcc32467cc0800000000000000
+      internalID: -3713708013768367164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_1
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1179
+        width: 90
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b6701a07f040ae0800000000000000
+      internalID: -1584124192515200238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_2
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1187
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aac58c2bd9a51f0800000000000000
+      internalID: -1055357771473704348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_3
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1188
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81caa4fcb26b1c10800000000000000
+      internalID: 2025321021131374990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_4
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 179
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d265ee89447b630800000000000000
+      internalID: 3942695422410501480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_5
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 183
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86775cb544add8aa0800000000000000
+      internalID: -6157025128413300888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_6
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 173
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f2caf7a780ef310800000000000000
+      internalID: 1440598253026160543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_7
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 159
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8983edfcf24adbca0800000000000000
+      internalID: -5999458603329767272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_8
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 82
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26339d73f65ef600800000000000000
+      internalID: 503935812095915563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_9
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 82
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ac21b7d3cf8e060800000000000000
+      internalID: 6983108563225987663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_10
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 56
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7eccdfe571b2410800000000000000
+      internalID: 1453281001509545976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_11
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 40
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74dc2d85c829b30c0800000000000000
+      internalID: -4594917863318172345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_12
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 62
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e6f5a8360d9b470800000000000000
+      internalID: 8410982905032961673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_13
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 47
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd61720848462760800000000000000
+      internalID: 7432707709137415668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_14
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 50
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e072100debde3350800000000000000
+      internalID: 5998473564659020008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_15
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf6d83a66be8faa0800000000000000
+      internalID: -6126888466974412884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_16
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 31
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545fc517001784250800000000000000
+      internalID: 5929113156149114181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_17
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 31
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797f3d00ccc925b90800000000000000
+      internalID: -7254563649739294825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_18
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 33
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a3f3c4a7aa4c4d0800000000000000
+      internalID: -3115177599991596535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_19
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 29
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266debc6219f08920800000000000000
+      internalID: 2990664010103182946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_20
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 31
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572fefd64c40602c0800000000000000
+      internalID: -4465876738785742219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_21
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813ad97afda4eb1b0800000000000000
+      internalID: -5638987358970993896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Walk3_22
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 13
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafd979053b93dc00800000000000000
+      internalID: 924253000635637679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Walk3_0: -3713708013768367164
+      Boss_Walk3_1: -1584124192515200238
+      Boss_Walk3_10: 1453281001509545976
+      Boss_Walk3_11: -4594917863318172345
+      Boss_Walk3_12: 8410982905032961673
+      Boss_Walk3_13: 7432707709137415668
+      Boss_Walk3_14: 5998473564659020008
+      Boss_Walk3_15: -6126888466974412884
+      Boss_Walk3_16: 5929113156149114181
+      Boss_Walk3_17: -7254563649739294825
+      Boss_Walk3_18: -3115177599991596535
+      Boss_Walk3_19: 2990664010103182946
+      Boss_Walk3_2: -1055357771473704348
+      Boss_Walk3_20: -4465876738785742219
+      Boss_Walk3_21: -5638987358970993896
+      Boss_Walk3_22: 924253000635637679
+      Boss_Walk3_3: 2025321021131374990
+      Boss_Walk3_4: 3942695422410501480
+      Boss_Walk3_5: -6157025128413300888
+      Boss_Walk3_6: 1440598253026160543
+      Boss_Walk3_7: -5999458603329767272
+      Boss_Walk3_8: 503935812095915563
+      Boss_Walk3_9: 6983108563225987663
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,731 @@
+fileFormatVersion: 2
+guid: ef0438b45aad5c144b3a92902a6c6163
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -400474175154034827
+    second: Boss_VolleyCharge_0
+  - first:
+      213: 5340285052309678226
+    second: Boss_VolleyCharge_1
+  - first:
+      213: -3370769363357014008
+    second: Boss_VolleyCharge_2
+  - first:
+      213: 845088954241913372
+    second: Boss_VolleyCharge_3
+  - first:
+      213: -3757393646078953105
+    second: Boss_VolleyCharge_4
+  - first:
+      213: -5644898665596073306
+    second: Boss_VolleyCharge_5
+  - first:
+      213: -31034527675724051
+    second: Boss_VolleyCharge_6
+  - first:
+      213: 1356652690009676137
+    second: Boss_VolleyCharge_7
+  - first:
+      213: 6996895494769331008
+    second: Boss_VolleyCharge_8
+  - first:
+      213: 4484362303242240407
+    second: Boss_VolleyCharge_9
+  - first:
+      213: -1956659432090820130
+    second: Boss_VolleyCharge_10
+  - first:
+      213: -728515758125412517
+    second: Boss_VolleyCharge_11
+  - first:
+      213: 4376141172356559643
+    second: Boss_VolleyCharge_12
+  - first:
+      213: -1601605230731603079
+    second: Boss_VolleyCharge_13
+  - first:
+      213: -2879269263460615740
+    second: Boss_VolleyCharge_14
+  - first:
+      213: -8293443722805904692
+    second: Boss_VolleyCharge_15
+  - first:
+      213: -3666588448433632773
+    second: Boss_VolleyCharge_16
+  - first:
+      213: -8068197905831025777
+    second: Boss_VolleyCharge_17
+  - first:
+      213: 9140178347675342689
+    second: Boss_VolleyCharge_18
+  - first:
+      213: 2431597472409153327
+    second: Boss_VolleyCharge_19
+  - first:
+      213: -4580337117219640288
+    second: Boss_VolleyCharge_20
+  - first:
+      213: -1674756376231135342
+    second: Boss_VolleyCharge_21
+  - first:
+      213: 8091317065997707173
+    second: Boss_VolleyCharge_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1242
+        height: 1215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577e9380cda317af0800000000000000
+      internalID: -400474175154034827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_1
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1205
+        width: 90
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2982f3606f08c1a40800000000000000
+      internalID: 5340285052309678226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_2
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1213
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808e5558f1f9831d0800000000000000
+      internalID: -3370769363357014008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_3
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1214
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1212392deb5abb00800000000000000
+      internalID: 845088954241913372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_4
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 205
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69772ce26e0bdbc0800000000000000
+      internalID: -3757393646078953105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_5
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 209
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aac114529a49a1b0800000000000000
+      internalID: -5644898665596073306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_6
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 199
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deecd12f24eb19ff0800000000000000
+      internalID: -31034527675724051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_7
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 185
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969da970f6cc3d210800000000000000
+      internalID: 1356652690009676137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_8
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 82
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bc140a167f91160800000000000000
+      internalID: 6996895494769331008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_9
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 82
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79108e071c7ab3e30800000000000000
+      internalID: 4484362303242240407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_10
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 64
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed12fc30d9c88d4e0800000000000000
+      internalID: -1956659432090820130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_11
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 86
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f09af17cac3e5f0800000000000000
+      internalID: -728515758125412517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_12
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 47
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b133641e53d2bbc30800000000000000
+      internalID: 4376141172356559643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_13
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 56
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973d5df3784f5c9e0800000000000000
+      internalID: -1601605230731603079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_14
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 50
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9bab22cd7ca08d0800000000000000
+      internalID: -2879269263460615740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_15
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaf579efd4c7ec80800000000000000
+      internalID: -8293443722805904692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_16
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 31
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf900998b39ad1dc0800000000000000
+      internalID: -3666588448433632773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_17
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 31
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83246570c0080090800000000000000
+      internalID: -8068197905831025777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_18
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 33
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167d7ecc7cf68de70800000000000000
+      internalID: 9140178347675342689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_19
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 29
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f6fab9405ceb120800000000000000
+      internalID: 2431597472409153327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_20
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 31
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c2698d8af5f60c0800000000000000
+      internalID: -4580337117219640288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_21
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2973c65f2f112c8e0800000000000000
+      internalID: -1674756376231135342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_VolleyCharge_22
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 13
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a769db70022a4070800000000000000
+      internalID: 8091317065997707173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_VolleyCharge_0: -400474175154034827
+      Boss_VolleyCharge_1: 5340285052309678226
+      Boss_VolleyCharge_10: -1956659432090820130
+      Boss_VolleyCharge_11: -728515758125412517
+      Boss_VolleyCharge_12: 4376141172356559643
+      Boss_VolleyCharge_13: -1601605230731603079
+      Boss_VolleyCharge_14: -2879269263460615740
+      Boss_VolleyCharge_15: -8293443722805904692
+      Boss_VolleyCharge_16: -3666588448433632773
+      Boss_VolleyCharge_17: -8068197905831025777
+      Boss_VolleyCharge_18: 9140178347675342689
+      Boss_VolleyCharge_19: 2431597472409153327
+      Boss_VolleyCharge_2: -3370769363357014008
+      Boss_VolleyCharge_20: -4580337117219640288
+      Boss_VolleyCharge_21: -1674756376231135342
+      Boss_VolleyCharge_22: 8091317065997707173
+      Boss_VolleyCharge_3: 845088954241913372
+      Boss_VolleyCharge_4: -3757393646078953105
+      Boss_VolleyCharge_5: -5644898665596073306
+      Boss_VolleyCharge_6: -31034527675724051
+      Boss_VolleyCharge_7: 1356652690009676137
+      Boss_VolleyCharge_8: 6996895494769331008
+      Boss_VolleyCharge_9: 4484362303242240407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

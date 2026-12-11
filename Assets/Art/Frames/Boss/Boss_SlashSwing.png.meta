@@ -1,0 +1,731 @@
+fileFormatVersion: 2
+guid: 85c6d4555ccb96a42bffb5347df09df1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8401656212549370647
+    second: Boss_SlashSwing_0
+  - first:
+      213: 9043810740073085406
+    second: Boss_SlashSwing_1
+  - first:
+      213: -4013503770071111334
+    second: Boss_SlashSwing_2
+  - first:
+      213: -5140313449959987375
+    second: Boss_SlashSwing_3
+  - first:
+      213: -8109428783863957066
+    second: Boss_SlashSwing_4
+  - first:
+      213: 768169300157830899
+    second: Boss_SlashSwing_5
+  - first:
+      213: -2305566987589645177
+    second: Boss_SlashSwing_6
+  - first:
+      213: -5659294085458913606
+    second: Boss_SlashSwing_7
+  - first:
+      213: -6065432355559473003
+    second: Boss_SlashSwing_8
+  - first:
+      213: -2523834952661801798
+    second: Boss_SlashSwing_9
+  - first:
+      213: -1467526752225825237
+    second: Boss_SlashSwing_10
+  - first:
+      213: -302723517502562724
+    second: Boss_SlashSwing_11
+  - first:
+      213: 7529045266440666269
+    second: Boss_SlashSwing_12
+  - first:
+      213: -7426079669171090404
+    second: Boss_SlashSwing_13
+  - first:
+      213: -700400782678243564
+    second: Boss_SlashSwing_14
+  - first:
+      213: -4822069575520453381
+    second: Boss_SlashSwing_15
+  - first:
+      213: -9221051313635216633
+    second: Boss_SlashSwing_16
+  - first:
+      213: -5893236079050782353
+    second: Boss_SlashSwing_17
+  - first:
+      213: 7573364024920535300
+    second: Boss_SlashSwing_18
+  - first:
+      213: 801527078059235538
+    second: Boss_SlashSwing_19
+  - first:
+      213: -2996195167828977346
+    second: Boss_SlashSwing_20
+  - first:
+      213: -7196678513261314843
+    second: Boss_SlashSwing_21
+  - first:
+      213: -8177913426478620776
+    second: Boss_SlashSwing_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_SlashSwing_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 1210
+        height: 1215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec7a064032576b80800000000000000
+      internalID: -8401656212549370647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_1
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1205
+        width: 90
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed93be1b3f1128d70800000000000000
+      internalID: 9043810740073085406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_2
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1213
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a596838e59b2d48c0800000000000000
+      internalID: -4013503770071111334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_3
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1214
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157e8fcd620f9a8b0800000000000000
+      internalID: -5140313449959987375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_4
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 205
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9f5769c75857f80800000000000000
+      internalID: -8109428783863957066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_5
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 209
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6944798e519aa00800000000000000
+      internalID: 768169300157830899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_6
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 199
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c0ada4a0bf000e0800000000000000
+      internalID: -2305566987589645177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_7
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 185
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab690c473062671b0800000000000000
+      internalID: -5659294085458913606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_8
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 82
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59087bd986143dba0800000000000000
+      internalID: -6065432355559473003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_9
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 82
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4e0ee7b7989fcd0800000000000000
+      internalID: -2523834952661801798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_10
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 64
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e6233b13c42abe0800000000000000
+      internalID: -1467526752225825237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_11
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 86
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e5a1290928ccbf0800000000000000
+      internalID: -302723517502562724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_12
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 47
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c380c77ca8c7860800000000000000
+      internalID: 7529045266440666269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_13
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 56
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c8e4dc2e341f890800000000000000
+      internalID: -7426079669171090404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_14
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 50
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417ce04f23da746f0800000000000000
+      internalID: -700400782678243564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_15
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc72ecf441941db0800000000000000
+      internalID: -4822069575520453381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_16
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 31
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703bf1b7fae380080800000000000000
+      internalID: -9221051313635216633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_17
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 31
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6989a28205073ea0800000000000000
+      internalID: -5893236079050782353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_18
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 33
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4017c1c847ef91960800000000000000
+      internalID: 7573364024920535300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_19
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 29
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8d39d71a89f1b00800000000000000
+      internalID: 801527078059235538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_20
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 31
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39dfcf8e506b66d0800000000000000
+      internalID: -2996195167828977346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_21
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec7f569503402c90800000000000000
+      internalID: -7196678513261314843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_SlashSwing_22
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 13
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f18da2117328e80800000000000000
+      internalID: -8177913426478620776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_SlashSwing_0: -8401656212549370647
+      Boss_SlashSwing_1: 9043810740073085406
+      Boss_SlashSwing_10: -1467526752225825237
+      Boss_SlashSwing_11: -302723517502562724
+      Boss_SlashSwing_12: 7529045266440666269
+      Boss_SlashSwing_13: -7426079669171090404
+      Boss_SlashSwing_14: -700400782678243564
+      Boss_SlashSwing_15: -4822069575520453381
+      Boss_SlashSwing_16: -9221051313635216633
+      Boss_SlashSwing_17: -5893236079050782353
+      Boss_SlashSwing_18: 7573364024920535300
+      Boss_SlashSwing_19: 801527078059235538
+      Boss_SlashSwing_2: -4013503770071111334
+      Boss_SlashSwing_20: -2996195167828977346
+      Boss_SlashSwing_21: -7196678513261314843
+      Boss_SlashSwing_22: -8177913426478620776
+      Boss_SlashSwing_3: -5140313449959987375
+      Boss_SlashSwing_4: -8109428783863957066
+      Boss_SlashSwing_5: 768169300157830899
+      Boss_SlashSwing_6: -2305566987589645177
+      Boss_SlashSwing_7: -5659294085458913606
+      Boss_SlashSwing_8: -6065432355559473003
+      Boss_SlashSwing_9: -2523834952661801798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
