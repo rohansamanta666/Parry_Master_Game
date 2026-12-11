@@ -141,7 +141,8 @@ public class BackdropSparkTests
         Assert.IsTrue(floorArt.enabled);
         Assert.AreEqual("RockyCastleFloor", floorArt.sprite.name);
         Assert.AreEqual(floor.bounds.max.y, floorArt.bounds.max.y, 0.01f, "art lines up with the walkable surface");
-        Assert.AreEqual(floor.bounds.size.x, floorArt.bounds.size.x, 0.01f, "art spans the floor");
+        float webViewWidth = 2f * Camera.main.orthographicSize * 16f / 9f;
+        Assert.AreEqual(webViewWidth, floorArt.bounds.size.x, 0.01f, "art reaches both edges of the Web view");
         AssertBlock("LeftWall", new Vector2(-10f, 1f), new Vector2(1f, 14f), new Color(0.16f, 0.17f, 0.22f, 1f));
         AssertBlock("RightWall", new Vector2(10f, 1f), new Vector2(1f, 14f), new Color(0.16f, 0.17f, 0.22f, 1f));
 
@@ -173,7 +174,7 @@ public class BackdropSparkTests
         Assert.AreEqual(scale, (Vector2)go.transform.localScale, $"{name} size");
         Assert.AreEqual(colour, sr.color, $"{name} colour");
         Assert.AreEqual(0, sr.sortingOrder, $"{name} order");
-        Assert.IsTrue(sr.enabled);
+        Assert.IsFalse(sr.enabled, $"{name} is a collision boundary without a visible strip");
         Assert.IsTrue(col.enabled && !col.isTrigger, $"{name} is solid");
         Assert.AreEqual(Vector2.one, col.size);
     }
