@@ -177,6 +177,14 @@ public class BackdropSparkTests
         Assert.IsFalse(sr.enabled, $"{name} is a collision boundary without a visible strip");
         Assert.IsTrue(col.enabled && !col.isTrigger, $"{name} is solid");
         Assert.AreEqual(Vector2.one, col.size);
+        var crates = go.transform.Find("BoundaryCrates").GetComponent<SpriteRenderer>();
+        Assert.IsTrue(crates.enabled);
+        Assert.AreEqual("BoundaryCrates", crates.sprite.name);
+        float insideWall = position.x < 0f ? col.bounds.max.x : col.bounds.min.x;
+        float insideCrates = position.x < 0f ? crates.bounds.max.x : crates.bounds.min.x;
+        Assert.AreEqual(insideWall, insideCrates, 0.01f, $"{name} art lines up with collision");
+        Assert.AreEqual(-4f, crates.bounds.min.y, 0.01f, $"{name} crates rest on the floor");
+        Assert.AreEqual(4f, crates.bounds.size.y, 0.01f, $"{name} crates leave the upper arena open");
     }
 
     // ---------------- Hit spark ----------------
