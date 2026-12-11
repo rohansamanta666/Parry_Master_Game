@@ -23,7 +23,8 @@
       height: min(100dvh, calc(100vw * 9 / 16));
       background: #090d17;
     }
-    #start, #status { position: absolute; }
+    #unity-canvas:focus, #unity-canvas:focus-visible { outline: none; }
+    #start, #status, #fullscreen { position: absolute; }
     #start {
       padding: .85rem 1.4rem;
       border: 1px solid #a37e53;
@@ -35,6 +36,20 @@
       cursor: pointer;
     }
     #start:hover { background: #34415b; }
+    #fullscreen {
+      top: .75rem;
+      right: .75rem;
+      width: 2.5rem;
+      height: 2.5rem;
+      border: 1px solid #a37e53;
+      border-radius: .4rem;
+      background: #222c42;
+      color: #fff1d9;
+      font: 1.25rem system-ui, sans-serif;
+      cursor: pointer;
+    }
+    #fullscreen:hover { background: #34415b; }
+    #start:focus-visible, #fullscreen:focus-visible { outline: 2px solid #fff1d9; outline-offset: 3px; }
     #status { margin: 1rem; color: #eee5d8; text-align: center; }
   </style>
 </head>
@@ -43,15 +58,19 @@
     <canvas id="unity-canvas" width="960" height="540"
       tabindex="-1" aria-label="Parry Master game"></canvas>
     <button id="start" type="button">Play</button>
+    <button id="fullscreen" type="button" hidden aria-label="Enter fullscreen"
+      aria-keyshortcuts="F" title="Fullscreen (F)">⛶</button>
     <p id="status" hidden aria-live="polite"></p>
   </main>
   <script>
     const arena = document.getElementById("arena");
     const canvas = document.getElementById("unity-canvas");
     const start = document.getElementById("start");
+    const fullscreen = document.getElementById("fullscreen");
     const status = document.getElementById("status");
     const build = "Build/";
     const canFullscreen = document.fullscreenEnabled && typeof arena.requestFullscreen === "function";
+    let gameReady = false;
 
     function showError(error) {
       status.textContent = "Unable to load Parry Master. Reload the page to try again.";
@@ -59,13 +78,35 @@
       console.error(error);
     }
 
+    function enterFullscreen() {
+      arena.requestFullscreen().catch(() => {
+        if (gameReady) canvas.focus({ preventScroll: true });
+      });
+    }
+
+    function syncFullscreenControl() {
+      fullscreen.hidden = !gameReady || !canFullscreen || document.fullscreenElement === arena;
+      if (gameReady) canvas.focus({ preventScroll: true });
+    }
+
+    fullscreen.addEventListener("click", enterFullscreen);
+    document.addEventListener("fullscreenchange", syncFullscreenControl);
+    window.addEventListener("keydown", event => {
+      if (!gameReady || !canFullscreen || event.repeat || event.altKey ||
+          event.ctrlKey || event.metaKey || event.key.toLowerCase() !== "f") return;
+
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      if (document.fullscreenElement === arena) {
+        document.exitFullscreen().catch(console.warn);
+      } else {
+        enterFullscreen();
+      }
+    }, { capture: true });
+
     if (canFullscreen) start.textContent = "Play Fullscreen";
     start.addEventListener("click", () => {
-      if (canFullscreen) {
-        arena.requestFullscreen().catch(() => {
-          // The canvas already fits the viewport if fullscreen is unavailable.
-        });
-      }
+      if (canFullscreen) enterFullscreen();
 
       start.hidden = true;
       status.textContent = "Loading…";
@@ -93,8 +134,9 @@
         createUnityInstance(canvas, config, (progress) => {
           status.textContent = "Loading " + Math.round(progress * 100) + "%";
         }).then(() => {
+          gameReady = true;
           status.hidden = true;
-          canvas.focus();
+          syncFullscreenControl();
         }).catch(showError);
       };
       document.body.appendChild(loader);
