@@ -184,7 +184,7 @@ public class BackdropSparkTests
         float insideCrates = position.x < 0f ? crates.bounds.max.x : crates.bounds.min.x;
         Assert.AreEqual(insideWall, insideCrates, 0.01f, $"{name} art lines up with collision");
         Assert.AreEqual(-4f, crates.bounds.min.y, 0.01f, $"{name} crates rest on the floor");
-        Assert.AreEqual(4f, crates.bounds.size.y, 0.01f, $"{name} crates leave the upper arena open");
+        Assert.AreEqual(5f, crates.bounds.size.y, 0.01f, $"{name} crates are taller than a full jump");
     }
 
     // ---------------- Hit spark ----------------
