@@ -131,9 +131,17 @@ public class BackdropSparkTests
     // ---------------- Floor and walls ----------------
 
     [UnityTest]
-    public IEnumerator FloorAndWallsAreUnchangedAndStillSolid()
+    public IEnumerator CastleFloorAndWallsAreStillSolid()
     {
-        AssertBlock("Floor", new Vector2(0f, -5f), new Vector2(21f, 2f), new Color(0.22f, 0.24f, 0.3f, 1f));
+        var floor = GameObject.Find("Floor").GetComponent<BoxCollider2D>();
+        var floorArt = floor.transform.Find("CastleFloorArt").GetComponent<SpriteRenderer>();
+        Assert.IsTrue(floor.enabled && !floor.isTrigger);
+        Assert.AreEqual(new Vector2(0f, -5f), (Vector2)floor.bounds.center);
+        Assert.AreEqual(new Vector2(21f, 2f), (Vector2)floor.bounds.size);
+        Assert.IsTrue(floorArt.enabled);
+        Assert.AreEqual("RockyCastleFloor", floorArt.sprite.name);
+        Assert.AreEqual(floor.bounds.max.y, floorArt.bounds.max.y, 0.01f, "art lines up with the walkable surface");
+        Assert.AreEqual(floor.bounds.size.x, floorArt.bounds.size.x, 0.01f, "art spans the floor");
         AssertBlock("LeftWall", new Vector2(-10f, 1f), new Vector2(1f, 14f), new Color(0.16f, 0.17f, 0.22f, 1f));
         AssertBlock("RightWall", new Vector2(10f, 1f), new Vector2(1f, 14f), new Color(0.16f, 0.17f, 0.22f, 1f));
 

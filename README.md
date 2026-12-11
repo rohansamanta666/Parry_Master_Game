@@ -4,7 +4,7 @@ A small 2D boss fight made in Unity. You face a hooded boss with sword attacks, 
 
 **Play in your browser:** https://rohansamanta666.github.io/Parry_Master_Game/
 
-The first visit downloads about 44 MB. Click the game once so it receives the keyboard.
+The first visit downloads about 44 MB. Select **Play Fullscreen** to load the game; it then has keyboard focus.
 
 ![Gameplay](Docs/Part14-Gameplay.png)
 
@@ -66,4 +66,4 @@ The first visit downloads about 44 MB. Click the game once so it receives the ke
 
 ## Web build
 
-`Tools → Build Web Release` makes a release Web build in `Builds/Web`. It starts in Arena, uses Gzip compression with Decompression Fallback so it runs on static hosts, and has a 960×540 canvas. The published build is on the `gh-pages` branch.
+`Tools → Build Web Release` makes a release Web build in `Builds/Web`. It starts in Arena and uses Gzip compression with Decompression Fallback for static hosting. The Web template fits the 16:9 arena to the browser window. Select **Play Fullscreen** to start in fullscreen where the browser supports it. The published build is on the `gh-pages` branch.
