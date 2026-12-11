@@ -15,13 +15,30 @@
       overflow: hidden;
       background: #090d17;
     }
-    #unity-canvas {
-      display: block;
+    #unity-canvas, #boundary-art {
       width: min(100vw, calc(100vh * 16 / 9));
       height: min(100vh, calc(100vw * 9 / 16));
       width: min(100vw, calc(100dvh * 16 / 9));
       height: min(100dvh, calc(100vw * 9 / 16));
-      background: #090d17;
+    }
+    #unity-canvas { display: block; background: #090d17; }
+    #boundary-art { position: absolute; pointer-events: none; }
+    .crate-stack {
+      position: absolute;
+      bottom: 16.6666667%;
+      width: 5.46875%;
+      height: 33.3333333%;
+      overflow: hidden;
+    }
+    .crate-stack.left { left: 0; }
+    .crate-stack.right { right: 0; transform: scaleX(-1); }
+    .crate-stack img {
+      position: absolute;
+      image-rendering: pixelated;
+      width: 112.04111601%;
+      height: 104.61694571%;
+      left: -6.02055800%;
+      top: -2.79046169%;
     }
     #unity-canvas:focus, #unity-canvas:focus-visible { outline: none; }
     #start, #status, #fullscreen { position: absolute; }
@@ -57,6 +74,10 @@
   <main id="arena">
     <canvas id="unity-canvas" width="960" height="540"
       tabindex="-1" aria-label="Parry Master game"></canvas>
+    <div id="boundary-art" hidden aria-hidden="true">
+      <div class="crate-stack left"><img src="TemplateData/BoundaryCrates.png" alt="" draggable="false"></div>
+      <div class="crate-stack right"><img src="TemplateData/BoundaryCrates.png" alt="" draggable="false"></div>
+    </div>
     <button id="start" type="button">Play</button>
     <button id="fullscreen" type="button" hidden aria-label="Enter fullscreen"
       aria-keyshortcuts="F" title="Fullscreen (F)">⛶</button>
@@ -65,6 +86,7 @@
   <script>
     const arena = document.getElementById("arena");
     const canvas = document.getElementById("unity-canvas");
+    const boundaryArt = document.getElementById("boundary-art");
     const start = document.getElementById("start");
     const fullscreen = document.getElementById("fullscreen");
     const status = document.getElementById("status");
@@ -134,6 +156,7 @@
         createUnityInstance(canvas, config, (progress) => {
           status.textContent = "Loading " + Math.round(progress * 100) + "%";
         }).then(() => {
+          boundaryArt.hidden = false;
           gameReady = true;
           status.hidden = true;
           syncFullscreenControl();
